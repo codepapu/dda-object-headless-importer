@@ -1,0 +1,16 @@
+assemble:
+  - from: build/vite
+    into: static
+
+object-headless-importer:
+  cssURLs:
+    - "assets/*.css"
+  friendlyURLMapping: object-headless-importer
+  htmlElementName: object-headless-importer
+  instanceable: false
+  name: Liferay Object Headless Importer
+  portletCategoryName: category.client-extensions
+  type: customElement
+  urls:
+    - "*.js"
+  useESM: true

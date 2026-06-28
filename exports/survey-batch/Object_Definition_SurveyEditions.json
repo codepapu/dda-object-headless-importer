@@ -1,0 +1,1891 @@
+{
+	"active": true,
+	"defaultLanguageId": "en_US",
+	"enableCategorization": true,
+	"enableComments": false,
+	"enableIndexSearch": true,
+	"enableLocalization": true,
+	"enableObjectEntryDraft": false,
+	"enableObjectEntryHistory": false,
+	"externalReferenceCode": "surveyEdition",
+	"label": {
+		"en_US": "Survey Editions"
+	},
+	"modifiable": true,
+	"name": "SurveyEditions",
+	"objectFolderExternalReferenceCode": "Statistical Survey",
+	"panelCategoryKey": "control_panel.object",
+	"parameterRequired": false,
+	"pluralLabel": {
+		"en_US": "Survey Editions"
+	},
+	"scope": "company",
+	"titleObjectFieldName": "id",
+	"objectFields": [
+		{
+			"indexed": false,
+			"localized": false,
+			"objectFieldSettings": [],
+			"readOnly": "true",
+			"DBType": "String",
+			"label": {
+				"en_US": "Author"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "f27561b8-9686-7404-4e9f-00612b7ade9d",
+			"indexedAsKeyword": false,
+			"system": true,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "creator",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": false,
+			"localized": false,
+			"objectFieldSettings": [],
+			"readOnly": "true",
+			"DBType": "Date",
+			"label": {
+				"en_US": "Create Date"
+			},
+			"type": "Date",
+			"required": false,
+			"externalReferenceCode": "c1aeee13-acd8-9b34-4ba7-6f1c43d066a2",
+			"indexedAsKeyword": false,
+			"system": true,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "createDate",
+			"state": false,
+			"businessType": "Date",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": false,
+			"localized": false,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "External Reference Code"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "e224bf28-8725-3f6b-306e-b7f2eb09763f",
+			"indexedAsKeyword": false,
+			"system": true,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "externalReferenceCode",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": false,
+			"objectFieldSettings": [],
+			"readOnly": "true",
+			"DBType": "Long",
+			"label": {
+				"en_US": "ID"
+			},
+			"type": "Long",
+			"required": false,
+			"externalReferenceCode": "fca7c9ab-30aa-be29-e0f9-ead0c532ee4c",
+			"indexedAsKeyword": true,
+			"system": true,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "id",
+			"state": false,
+			"businessType": "LongInteger",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": false,
+			"localized": false,
+			"objectFieldSettings": [],
+			"readOnly": "true",
+			"DBType": "Date",
+			"label": {
+				"en_US": "Modified Date"
+			},
+			"type": "Date",
+			"required": false,
+			"externalReferenceCode": "d131fcdb-524a-dfc4-9f40-b9bec459a07a",
+			"indexedAsKeyword": false,
+			"system": true,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "modifiedDate",
+			"state": false,
+			"businessType": "Date",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": false,
+			"localized": false,
+			"objectFieldSettings": [],
+			"readOnly": "true",
+			"DBType": "String",
+			"label": {
+				"en_US": "Status"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "ffefc87a-621a-44ec-b81b-53f30b8cb7e3",
+			"indexedAsKeyword": false,
+			"system": true,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "status",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": false,
+			"objectFieldSettings": [
+				{
+					"name": "timeStorage",
+					"value": "convertToUTC"
+				}
+			],
+			"readOnly": "false",
+			"DBType": "DateTime",
+			"label": {
+				"en_US": "Edition Year "
+			},
+			"type": "DateTime",
+			"required": true,
+			"externalReferenceCode": "a4f88561-f8e2-901b-8898-70b9eca0aa73",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "editionYear",
+			"state": false,
+			"businessType": "DateTime",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "Contact organization"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "7d9babcc-9a5c-6ddb-483e-23797ad4ac95",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "contactOrganization",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "Contact organization unit"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "14199eed-4c16-d373-3fdd-6751f95b0ac2",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "contactOrganizationUnit",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "Contact name"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "1734001f-172f-891e-5e33-ca1cd98771aa",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "contactName",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "Contact person function"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "3f08bdba-446f-387c-97ec-791fa259190d",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "contactPersonFunction",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Contact mail address"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "32b050a5-9e1d-e0ba-45a9-880483f2aff7",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "contactMailAddress",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "Contact email address"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "aeee9481-6966-83dd-7807-ad3e66385c39",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "contactEmailAddress",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "Contact phone number"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "74f3fa24-63d1-e804-ef1d-35370ba97080",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "contactPhoneNumber",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "Contact fax number"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "5094b437-3729-cbcb-d9de-6af8adb5eb76",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "contactFaxNumber",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": false,
+			"objectFieldSettings": [
+				{
+					"name": "timeStorage",
+					"value": "convertToUTC"
+				}
+			],
+			"readOnly": "false",
+			"DBType": "DateTime",
+			"label": {
+				"en_US": "Metadata last certified"
+			},
+			"type": "DateTime",
+			"required": false,
+			"externalReferenceCode": "96b693c4-bf57-22d9-6bc5-7ec3a0172c08",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "metadataLastCertified",
+			"state": false,
+			"businessType": "DateTime",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": false,
+			"objectFieldSettings": [
+				{
+					"name": "timeStorage",
+					"value": "convertToUTC"
+				}
+			],
+			"readOnly": "false",
+			"DBType": "DateTime",
+			"label": {
+				"en_US": "Metadata last posted"
+			},
+			"type": "DateTime",
+			"required": false,
+			"externalReferenceCode": "762b51ab-5dfc-39b5-f96f-ba71ad2d7b4e",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "metadataLastPosted",
+			"state": false,
+			"businessType": "DateTime",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": false,
+			"objectFieldSettings": [
+				{
+					"name": "timeStorage",
+					"value": "convertToUTC"
+				}
+			],
+			"readOnly": "false",
+			"DBType": "DateTime",
+			"label": {
+				"en_US": "Metadata last update"
+			},
+			"type": "DateTime",
+			"required": false,
+			"externalReferenceCode": "ba2fc869-aada-dd67-b41f-6df1c3d69cc6",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "metadataLastUpdate",
+			"state": false,
+			"businessType": "DateTime",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Data description"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "96ed63d8-0484-1248-4d54-174f06ae749b",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "dataDescription",
+			"state": false,
+			"businessType": "RichText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Classification"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "4c4f456d-7db7-e4a3-d23f-512c4837e420",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "classification",
+			"state": false,
+			"businessType": "RichText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Sector coverage"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "34c604a3-b499-8213-867a-5cb17e451da7",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "sectorCoverage",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Statistical concepts and definitions"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "9d8f1464-0ce5-02fd-4686-4942caf9592d",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "statisticalConceptsAndDefinitions",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Statistical unit"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "85ea0469-359a-8125-bce1-11adc83e6385",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "statisticalUnit",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Statistical population"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "c016e031-9756-4e8d-7393-ed7a20e47153",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "statisticalPopulation",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "Reference area"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "3df8e64e-8102-db08-1cf6-8b3fd1acd8a4",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "referenceArea",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "Time coverage"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "2084ab30-facc-07a7-17e1-b0c5fd88261a",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "timeCoverage",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "Base period"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "72a60a60-0c8c-21f7-5329-a8b1ce4a1e76",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "basePeriod",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Unit of measure"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "195e71c6-f9f5-b683-97bb-3220f1be4b8a",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "unitOfMeasure",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Reference period"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "b59b402a-5734-1af2-cb7d-d6f066dabb8c",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "referencePeriod",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Legal acts and other agreements"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "8c7330f4-be43-2e81-0ac3-8242e157b432",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "legalActsAndOtherAgreements",
+			"state": false,
+			"businessType": "RichText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Data sharing"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "a12ceab4-e9a0-3c7e-bd15-34e331f8de26",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "dataSharing",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Confidentiality – policy"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "c1ae3ad2-b9dd-9830-3118-1ab95385fd31",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "confidentialityPolicy",
+			"state": false,
+			"businessType": "RichText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Confidentiality – data treatment"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "8b813631-ac32-9263-84d0-33411d32564b",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "confidentialityDataTreatment",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Release calendar"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "7b53f5eb-5dc1-9114-8d3f-5926ef8e5087",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "releaseCalendar",
+			"state": false,
+			"businessType": "RichText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Release calendar access"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "1d05513f-8201-124d-f9f2-bce3d11ade43",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "releaseCalendarAccess",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "User access"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "f7f23316-776d-0a05-5636-374f9920f44d",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "userAccess",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "Frequency of dissemination"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "35f09a4b-66c3-3cf2-b320-3a8fc2314bf9",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "frequencyOfDissemination",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "News release"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "397d773a-655e-6022-e78c-4d3283b4345f",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "newsRelease",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "On-line database"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "b32465d3-a8a9-aa63-4fe7-bc0e1c5a6662",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "onlineDatabase",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Micro-data access"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "8f468ef4-48ee-19c7-1c62-6f3e52307de6",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "microdataAccess",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Other"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "05153524-221c-fcf6-2519-facbfdeb474a",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "other",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Documentation on methodology"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "3aeab4a8-c84f-4db8-8b87-58ee85e72614",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "documentationOnMethodology",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Quality Management and Documentation"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "8ae52019-a0d9-7cfb-2ecb-cbb65e1f28c1",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "qualityManagementAndDocumentation",
+			"state": false,
+			"businessType": "RichText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "User needs"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "9e8db39c-0859-4004-1b7f-42d755b7febd",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "userNeeds",
+			"state": false,
+			"businessType": "RichText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Source data"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "ba2cb0bb-921b-6f4f-fc36-28ad757248b7",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "sourceData",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "Frequency of data collection"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "5ee8babc-0bba-6310-416f-6f48db294b93",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "frequencyOfDataCollection",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Data collection"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "8ae9b5b1-089d-ae29-18ec-d3b814e61b97",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "dataCollection",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Data validation"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "52005c39-d285-2b00-29ef-c94b61a1cb92",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "dataValidation",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Data compilation"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "474cb2b2-9d4e-6de7-edd4-0aa16e2a1241",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "dataCompilation",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Adjustment"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "632fe2ae-b133-25d5-2e9f-63a02a27ab66",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "adjustment",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Comment"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "c64c0a14-664b-554c-c8da-6d0f0563784b",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "comment",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": false,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "Integer",
+			"label": {
+				"en_US": "year"
+			},
+			"type": "Integer",
+			"required": false,
+			"externalReferenceCode": "725ec9c1-c85d-c81c-4aa8-0201c5dbb714",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "year",
+			"state": false,
+			"businessType": "Integer",
+			"readOnlyConditionExpression": ""
+		}
+	],
+	"objectActions": [],
+	"objectLayouts": [
+		{
+			"objectLayoutTabs": [
+				{
+					"name": {
+						"en_US": "Add Data Fields"
+					},
+					"objectLayoutBoxes": [
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "editionYear",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "year",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": true,
+							"name": {
+								"en_US": "Publish to Users"
+							},
+							"priority": 0,
+							"type": "regular"
+						}
+					],
+					"priority": 0
+				},
+				{
+					"name": {
+						"en_US": "Additional information (Statistics)"
+					},
+					"objectLayoutBoxes": [
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "contactOrganization",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "contactName",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "contactOrganizationUnit",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "contactPersonFunction",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "contactMailAddress",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "contactEmailAddress",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "contactPhoneNumber",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "contactFaxNumber",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": true,
+							"name": {
+								"en_US": "Contact"
+							},
+							"priority": 0,
+							"type": "regular"
+						},
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "metadataLastCertified",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "metadataLastPosted",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "metadataLastUpdate",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": true,
+							"name": {
+								"en_US": "Metadata Update"
+							},
+							"priority": 0,
+							"type": "regular"
+						},
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "statisticalConceptsAndDefinitions",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "statisticalUnit",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "statisticalPopulation",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "dataDescription",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "classification",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "sectorCoverage",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "referenceArea",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "timeCoverage",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "basePeriod",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": true,
+							"name": {
+								"en_US": "Statistical Presentation"
+							},
+							"priority": 0,
+							"type": "regular"
+						},
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "unitOfMeasure",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": true,
+							"name": {
+								"en_US": "Unit of Measure"
+							},
+							"priority": 0,
+							"type": "regular"
+						},
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "referencePeriod",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": true,
+							"name": {
+								"en_US": "Reference Period"
+							},
+							"priority": 0,
+							"type": "regular"
+						},
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "legalActsAndOtherAgreements",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "dataSharing",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": true,
+							"name": {
+								"en_US": "Institutional Mandate"
+							},
+							"priority": 0,
+							"type": "regular"
+						},
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "confidentialityPolicy",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "confidentialityDataTreatment",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": true,
+							"name": {
+								"en_US": "Confidentiality"
+							},
+							"priority": 0,
+							"type": "regular"
+						},
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "releaseCalendar",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "releaseCalendarAccess",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "userAccess",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": true,
+							"name": {
+								"en_US": "Release Policy"
+							},
+							"priority": 0,
+							"type": "regular"
+						},
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "frequencyOfDissemination",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "newsRelease",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "onlineDatabase",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "microdataAccess",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "other",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": true,
+							"name": {
+								"en_US": "Frequency of Dissemination"
+							},
+							"priority": 0,
+							"type": "regular"
+						},
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "documentationOnMethodology",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "qualityManagementAndDocumentation",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": true,
+							"name": {
+								"en_US": "Accessibility and Clarity"
+							},
+							"priority": 0,
+							"type": "regular"
+						},
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "userNeeds",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": true,
+							"name": {
+								"en_US": "Relevance"
+							},
+							"priority": 0,
+							"type": "regular"
+						},
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "sourceData",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "frequencyOfDataCollection",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": true,
+							"name": {
+								"en_US": "Source Data"
+							},
+							"priority": 0,
+							"type": "regular"
+						},
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "dataCollection",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "dataCompilation",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "dataValidation",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "adjustment",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": true,
+							"name": {
+								"en_US": "Statistical Processing"
+							},
+							"priority": 0,
+							"type": "regular"
+						},
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "comment",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": true,
+							"name": {
+								"en_US": "Comment"
+							},
+							"priority": 0,
+							"type": "regular"
+						}
+					],
+					"priority": 0
+				}
+			],
+			"objectDefinitionExternalReferenceCode": "surveyEdition",
+			"name": {
+				"en_US": "default"
+			},
+			"defaultObjectLayout": true
+		}
+	],
+	"objectViews": [],
+	"objectValidationRules": [],
+	"portlet": true,
+	"restContextPath": "/o/c/surveyeditionses",
+	"system": false
+}

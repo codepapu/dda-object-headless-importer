@@ -1,0 +1,440 @@
+{
+	"active": true,
+	"defaultLanguageId": "en_US",
+	"enableCategorization": true,
+	"enableComments": false,
+	"enableIndexSearch": true,
+	"enableLocalization": true,
+	"enableObjectEntryDraft": false,
+	"enableObjectEntryHistory": false,
+	"externalReferenceCode": "surveyEntry",
+	"label": {
+		"en_US": "Survey Entry "
+	},
+	"modifiable": true,
+	"name": "SurveyEntry",
+	"objectFolderExternalReferenceCode": "Statistical Survey",
+	"panelCategoryKey": "control_panel.object",
+	"parameterRequired": false,
+	"pluralLabel": {
+		"en_US": "Survey Entries"
+	},
+	"scope": "company",
+	"objectFields": [
+		{
+			"indexed": false,
+			"localized": false,
+			"objectFieldSettings": [],
+			"readOnly": "true",
+			"DBType": "String",
+			"label": {
+				"en_US": "Author"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "202913fe-13c8-a00f-17ae-6831a0252757",
+			"indexedAsKeyword": false,
+			"system": true,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "creator",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": false,
+			"localized": false,
+			"objectFieldSettings": [],
+			"readOnly": "true",
+			"DBType": "Date",
+			"label": {
+				"en_US": "Create Date"
+			},
+			"type": "Date",
+			"required": false,
+			"externalReferenceCode": "d7d5f72d-36b2-18d0-67f2-cbd7af3b1a18",
+			"indexedAsKeyword": false,
+			"system": true,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "createDate",
+			"state": false,
+			"businessType": "Date",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": false,
+			"localized": false,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "External Reference Code"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "e963dcc5-3421-2548-c7b4-f94d592eed81",
+			"indexedAsKeyword": false,
+			"system": true,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "externalReferenceCode",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": false,
+			"objectFieldSettings": [],
+			"readOnly": "true",
+			"DBType": "Long",
+			"label": {
+				"en_US": "ID"
+			},
+			"type": "Long",
+			"required": false,
+			"externalReferenceCode": "c22fecfc-b729-a79d-553f-683fd0d542c1",
+			"indexedAsKeyword": true,
+			"system": true,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "id",
+			"state": false,
+			"businessType": "LongInteger",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": false,
+			"localized": false,
+			"objectFieldSettings": [],
+			"readOnly": "true",
+			"DBType": "Date",
+			"label": {
+				"en_US": "Modified Date"
+			},
+			"type": "Date",
+			"required": false,
+			"externalReferenceCode": "8e5f328d-dafd-889d-0663-dbebf7c2df4d",
+			"indexedAsKeyword": false,
+			"system": true,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "modifiedDate",
+			"state": false,
+			"businessType": "Date",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": false,
+			"localized": false,
+			"objectFieldSettings": [],
+			"readOnly": "true",
+			"DBType": "String",
+			"label": {
+				"en_US": "Status"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "6a7239b1-5859-7719-6c81-a18909a493fa",
+			"indexedAsKeyword": false,
+			"system": true,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "status",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": false,
+			"objectFieldSettings": [
+				{
+					"name": "acceptedFileExtensions",
+					"value": "jpeg, jpg, pdf, png"
+				},
+				{
+					"name": "maximumFileSize",
+					"value": 100
+				},
+				{
+					"name": "fileSource",
+					"value": "documentsAndMedia"
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Long",
+			"label": {
+				"en_US": "Thumbnail Image"
+			},
+			"type": "Long",
+			"required": true,
+			"externalReferenceCode": "063951a5-30d0-303e-7250-16cea5b69318",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "thumbnailImage",
+			"state": false,
+			"businessType": "Attachment",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": false,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "Image alt"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "21142f4c-0b40-ba93-bb5e-3ae32b431ae6",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "imageAlt",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": false,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "Boolean",
+			"label": {
+				"en_US": "Publish to Users"
+			},
+			"type": "Boolean",
+			"required": false,
+			"externalReferenceCode": "503b57ad-b442-8edd-0d76-9805f0e3b534",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "publishToUsers",
+			"state": false,
+			"businessType": "Boolean",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [],
+			"readOnly": "false",
+			"DBType": "String",
+			"label": {
+				"en_US": "Survey Name"
+			},
+			"type": "String",
+			"required": false,
+			"externalReferenceCode": "402e54e6-fee4-1879-95b6-345cb230eb8b",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "surveyName",
+			"state": false,
+			"businessType": "Text",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "category"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "b58dfbd6-007a-27ff-a795-e3c991aba148",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "category",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": false,
+			"objectFieldSettings": [
+				{
+					"name": "timeStorage",
+					"value": "convertToUTC"
+				}
+			],
+			"readOnly": "false",
+			"DBType": "DateTime",
+			"label": {
+				"en_US": "Edition Year"
+			},
+			"type": "DateTime",
+			"required": false,
+			"externalReferenceCode": "eea33b81-9e49-6a1a-d6ed-58257a5818a7",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "",
+			"unique": false,
+			"name": "editionYear",
+			"state": false,
+			"businessType": "DateTime",
+			"readOnlyConditionExpression": ""
+		},
+		{
+			"indexed": true,
+			"localized": true,
+			"objectFieldSettings": [
+				{
+					"name": "showCounter",
+					"value": false
+				}
+			],
+			"readOnly": "false",
+			"DBType": "Clob",
+			"label": {
+				"en_US": "Short Description"
+			},
+			"type": "Clob",
+			"required": false,
+			"externalReferenceCode": "6448f85a-d342-9c61-e87f-06add72bf819",
+			"indexedAsKeyword": false,
+			"system": false,
+			"indexedLanguageId": "en_US",
+			"unique": false,
+			"name": "shortDescription",
+			"state": false,
+			"businessType": "LongText",
+			"readOnlyConditionExpression": ""
+		}
+	],
+	"objectActions": [],
+	"objectLayouts": [
+		{
+			"objectLayoutTabs": [
+				{
+					"name": {
+						"en_US": "Add Data"
+					},
+					"objectLayoutBoxes": [
+						{
+							"objectLayoutRows": [
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "publishToUsers",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "category",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "shortDescription",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "thumbnailImage",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "imageAlt",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "surveyName",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								},
+								{
+									"objectLayoutColumns": [
+										{
+											"objectFieldName": "editionYear",
+											"size": 12,
+											"priority": 0
+										}
+									],
+									"priority": 0
+								}
+							],
+							"collapsable": false,
+							"name": {
+								"en_US": "Publish to Users"
+							},
+							"priority": 0,
+							"type": "regular"
+						},
+						{
+							"objectLayoutRows": [],
+							"collapsable": false,
+							"name": {
+								"en_US": "Categorization"
+							},
+							"priority": 0,
+							"type": "categorization"
+						}
+					],
+					"priority": 0
+				}
+			],
+			"objectDefinitionExternalReferenceCode": "surveyEntry",
+			"name": {
+				"en_US": "default"
+			},
+			"defaultObjectLayout": true
+		}
+	],
+	"objectViews": [],
+	"objectValidationRules": [],
+	"portlet": true,
+	"restContextPath": "/o/c/surveyentries",
+	"system": false
+}
