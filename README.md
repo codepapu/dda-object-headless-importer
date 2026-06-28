@@ -1,4 +1,4 @@
-# DDA Object Headless Importer
+# Liferay Object Headless Importer
 
 Liferay **custom element** client extension that imports Objects, picklists, folders, relationships, layouts, and related metadata into a Liferay DXP instance using the **Headless Object Admin REST API**.
 
@@ -23,15 +23,13 @@ Use it when site initializer or batch import is not enough — for example selec
 ## Project structure
 
 ```
-dda-object-headless-importer/
+object-headless-importer/
 ├── client-extension.yaml    # Liferay CE definition (custom element)
-├── exports/                 # Export JSON — add your batches here
-│   ├── list-type-batch/
-│   ├── dda-batch/           # example batch folder (rename as needed)
-│   └── ...
+├── exports/                 # Export JSON — add your batches here (empty by default)
+│   └── my-batch/            # one subfolder per batch group
 ├── src/
 │   ├── components/          # React UI
-│   ├── data/                  # Catalog built from exports/**/*.json
+│   ├── data/                # Catalog built from exports/**/*.json
 │   ├── lib/                   # API client, sanitizers, matching
 │   ├── services/              # Per-phase importers
 │   └── types/
@@ -44,8 +42,8 @@ Export JSON is loaded at build time via `import.meta.glob('../../exports/**/*.js
 ## Add your object exports
 
 1. Export objects from Liferay: **Control Panel → Objects → Export** (or Data Migration Center).
-2. Place JSON files under `exports/<your-batch-name>/`.
-3. Supported file types in one batch folder:
+2. Create a subfolder under `exports/`, e.g. `exports/my-objects/`.
+3. Place JSON files in that folder:
    - `ListType_*.json` — picklists
    - `Object_Folder_*.json` — object folders
    - `Object_Definition_*.json` — object definitions (fields, layouts, relationships embedded in export)
@@ -75,7 +73,7 @@ Imports run in this order (dependencies top → bottom):
 ## Local development
 
 ```bash
-cd dda-object-headless-importer
+cd object-headless-importer
 npm install
 npm run dev
 ```
@@ -96,20 +94,20 @@ Copy this folder into your workspace:
 ```
 your-liferay-workspace/
 └── client-extensions/
-    └── dda-object-headless-importer/
+    └── object-headless-importer/
 ```
 
 From the workspace root:
 
 ```bash
 # Install frontend deps first
-cd client-extensions/dda-object-headless-importer && npm install && cd ../..
+cd client-extensions/object-headless-importer && npm install && cd ../..
 
 # Build CE zip (Gradle task name may vary by workspace)
-./gradlew :client-extensions:dda-object-headless-importer:build
+./gradlew :client-extensions:object-headless-importer:build
 ```
 
-Copy the zip from `client-extensions/dda-object-headless-importer/dist/` to Liferay `deploy/`. Remove the zip from `deploy/` after processing to avoid redeploy loops.
+Copy the zip from `client-extensions/object-headless-importer/dist/` to Liferay `deploy/`. Remove the zip from `deploy/` after processing to avoid redeploy loops.
 
 ### Option B — npm only
 
@@ -155,6 +153,7 @@ Deploy as a custom element on a page where the user is authenticated (uses `Life
 | Picklist import fails | Object fields reference missing list type | Run **picklists** phase first |
 | `Already exists` / skipped | Resource ERC already on server | Expected for idempotent import; use **Check & add** |
 | Groovy validation/action fails | Script Management disabled | Enable Script Management in System Settings |
+| Empty UI / no batches | No JSON in `exports/` | Add export files under `exports/<batch-name>/` and rebuild |
 
 ## Relationship to site initializer
 
@@ -166,4 +165,4 @@ Deploy as a custom element on a page where the user is authenticated (uses `Life
 
 ## License
 
-Use and adapt for your Liferay project. Export JSON in `exports/` may contain project-specific object definitions — replace with your own exports.
+Use and adapt for your Liferay project.

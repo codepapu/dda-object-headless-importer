@@ -1,5 +1,5 @@
 {
-  "name": "dda-object-headless-importer",
+  "name": "object-headless-importer",
   "version": "1.0.0",
   "private": true,
   "type": "module",

@@ -1,26 +1,10 @@
 import type { ObjectFolder } from '@/types/liferay';
 
 /**
- * Canonical object-folder metadata aligned with object-batch-site-initializer.
- * Used when exports lack an explicit Object_Folder JSON file.
+ * Optional fallback folder metadata when exports lack an explicit Object_Folder JSON file.
+ * Add project-specific entries here if needed; otherwise resolveFolderSeed derives names from ERC.
  */
-const CANONICAL_FOLDERS: Record<string, ObjectFolder> = {
-  'data-and-statistics-objects': {
-    externalReferenceCode: 'data-and-statistics-objects',
-    name: 'DataAndStatistics',
-    label: { en_US: 'Data and Statistics' },
-  },
-  'dda-objects': {
-    externalReferenceCode: 'dda-objects',
-    name: 'DDA',
-    label: { en_US: 'DDA' },
-  },
-  'Statistical Survey': {
-    externalReferenceCode: 'Statistical Survey',
-    name: 'StatisticalSurvey',
-    label: { en_US: 'Statistical Survey' },
-  },
-};
+const CANONICAL_FOLDERS: Record<string, ObjectFolder> = {};
 
 export function getCanonicalFolderMetadata(exportErc: string): ObjectFolder | undefined {
   return CANONICAL_FOLDERS[exportErc];
